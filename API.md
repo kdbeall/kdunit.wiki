@@ -1,6 +1,8 @@
 ## Draft API ##
 
-assertStructEquals()
+assertNull(void *)
+
+assertNotNull(void *)
 
 assertStringEquals(const char * expected, const char * actual)
 
