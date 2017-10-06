@@ -1,10 +1,10 @@
 ## Draft API ##
 
-assertNull(void *)
+assertNull(const void *p)
 
-assertNotNull(void *)
+assertNotNull(const void *p)
 
-assertStringEquals(const char * expected, const char * actual)
+assertStringEquals( const char * expected, const char * actual)
 
 assertDoubleEquals(const double expected, const double actual, const double delta)
 
